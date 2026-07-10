@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "admis-agent-adapters-preview"
+version = "0.1.0"
+description = "Security adapters for guarding AI agent tool calls with ADMIS Action Guard."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ADMIS Labs"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["admis_agent_adapters*"]
